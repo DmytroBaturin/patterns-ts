@@ -1,1 +1,1 @@
-export { BuilderPattern } from "./ui";
+export { BuilderPattern } from "./usage-ui";
