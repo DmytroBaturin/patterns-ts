@@ -1,10 +1,11 @@
 import { Layout } from "@/shared/layout";
 import { UsageForm } from "@/shared/components/ui/usage-form.tsx";
-
-import { useButtonFactory } from "@/patterns/abstract-factory/model";
+import { useAbstractButtonsFactory } from "@/patterns/abstract-factory/model";
 
 export const AbstractFactoryPattern = () => {
-  const factory = useButtonFactory();
+  const abstractFactory = useAbstractButtonsFactory();
+
+  const factory = abstractFactory.mac();
 
   const SubmitButton = factory.createSubmit();
   const DestructiveButton = factory.createDestructive();
