@@ -1,22 +1,5 @@
 import { create } from "zustand/react";
-
-export type Engine = "V18" | "V8";
-
-export type Color = "red" | "green" | "blue";
-
-interface Car {
-  engine: Engine | null;
-  color: Color | null;
-  spoiler: boolean | null;
-}
-
-interface CarBuilder {
-  setEngine(engine: Engine): CarBuilder;
-  setColor(color: Color): CarBuilder;
-  setSpoiler(spoiler: boolean): CarBuilder;
-  resetDraft(): CarBuilder;
-  build(): Car;
-}
+import { Car, CarBuilder } from "@/patterns/builder/types";
 
 const initCarState: Car = {
   engine: null,

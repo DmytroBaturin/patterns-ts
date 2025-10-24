@@ -18,6 +18,11 @@ export const patterns: Record<string, PatternMeta> = {
     name: "Builder",
     description: "Builder pattern",
   },
+  abstractFactory: {
+    path: "abstract-Factory",
+    name: "Abstract Factory",
+    description: "Abstract Factory",
+  },
 };
 
 export const routerMapper = (

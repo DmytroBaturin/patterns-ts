@@ -5,6 +5,7 @@ import App from "./App.tsx";
 import { createBrowserRouter, RouterProvider } from "react-router";
 import { patterns, routerMapper } from "./patterns";
 import { BuilderPattern } from "./patterns/builder";
+import { AbstractFactoryPattern } from "@/patterns/abstract-factory";
 
 const router = createBrowserRouter([
   {
@@ -12,6 +13,7 @@ const router = createBrowserRouter([
     element: <App />,
   },
   routerMapper(patterns.builder, <BuilderPattern />),
+  routerMapper(patterns.abstractFactory, <AbstractFactoryPattern />),
 ]);
 
 createRoot(document.getElementById("root")!).render(
