@@ -8,22 +8,22 @@ import {
 export const useAbstractButtonsFactory = (): AbstractButtonsFactory => {
   const macOSButtonsFactory = (): MacOSFactory => {
     return {
-      createSubmit(props?: ButtonBaseProps): ButtonComponent {
-        return () => <button {...props}>{props?.children}</button>;
+      createSubmit(): ButtonComponent {
+        return (props?: ButtonBaseProps) => <button className='bg-green-400' {...props}>{props?.children}</button>;
       },
-      createDestructive(props?: ButtonBaseProps): ButtonComponent {
-        return () => <button {...props}>{props?.children}</button>;
+      createDestructive(): ButtonComponent {
+        return (props?: ButtonBaseProps) => <button className='bg-red-400' {...props}>{props?.children}</button>;
       },
     };
   };
 
   const windowsButtonsFactory = (): MacOSFactory => {
     return {
-      createSubmit(props?: ButtonBaseProps): ButtonComponent {
-        return () => <button {...props}>{props?.children}</button>;
+      createSubmit(): ButtonComponent {
+        return (props?: ButtonBaseProps) => <button {...props}>{props?.children}</button>;
       },
-      createDestructive(props?: ButtonBaseProps): ButtonComponent {
-        return () => <button {...props}>{props?.children}</button>;
+      createDestructive(): ButtonComponent {
+        return (props?: ButtonBaseProps) => <button {...props}>{props?.children}</button>;
       },
     };
   };

@@ -13,10 +13,12 @@ export const AbstractFactoryPattern = () => {
   return (
     <Layout patternName="Abstract Factory">
       <UsageForm>
-        <UsageForm.Actions></UsageForm.Actions>
-        <UsageForm.Form className="flex gap-2">
+        <UsageForm.Form className="flex gap-2 flex-col">
+          <UsageForm.Title>Mac</UsageForm.Title>
+          <UsageForm.Box className='flex gap-2'>
           <SubmitButton>Submit Button</SubmitButton>
           <DestructiveButton>Destructive Button</DestructiveButton>
+          </UsageForm.Box>
         </UsageForm.Form>
       </UsageForm>
     </Layout>
